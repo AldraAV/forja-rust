@@ -24,3 +24,9 @@ Desktop.ini
 # Legacy/Ignored
 tools/
 
+
+graphify-out/
+
+*.log
+
+__pycache__/
